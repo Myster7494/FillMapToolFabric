@@ -1,0 +1,30 @@
+{
+	"schemaVersion": 1,
+	"id": "fillmaptoolfabric",
+	"version": "${version}",
+	"name": "Fill Map Tool Fabric",
+	"description": "Quickly fill id-continuous maps in frames.",
+	"authors": [
+		"Myster"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/template-mod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"me.myster.fillmaptoolfabric.FillMapToolFabric"
+		]
+	},
+	"mixins": [
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.4",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
