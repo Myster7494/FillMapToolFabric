@@ -35,7 +35,7 @@ public class FillMapToolItem {
         if (customData != null) {
             CompoundTag nbt = customData.copyTag();
             if (nbt.contains(FILLED_MAP_ID)) {
-                return nbt.getInt(FILLED_MAP_ID);
+                return nbt.getInt(FILLED_MAP_ID).get();
             }
         }
         return 0;
